@@ -1,4 +1,4 @@
-![It's a good day to code](https://capsule-render.vercel.app/api?type=blur&color=timeGradient&height=220&section=header&text=It's%20a%20good%20day%20to%20code&fontColor=8250df&fontSize=52)
+![From pixels to maps](https://capsule-render.vercel.app/api?type=blur&color=timeGradient&height=220&section=header&text=From%20pixels%20to%20maps%20&fontColor=8250df&fontSize=52)
 
 ## 👋 안녕하세요, gyuping입니다
 
